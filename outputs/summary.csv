@@ -1,0 +1,4 @@
+priority,tickets,eligible,met,open_tickets,median_response_hours,avg_csat,target_hours,sla_pct
+High,703,700,241,87,6.52,2.97,4,34.43
+Medium,1773,1755,1278,190,6.23,2.99,12,72.82
+Low,1024,1008,935,124,6.01,2.98,24,92.76

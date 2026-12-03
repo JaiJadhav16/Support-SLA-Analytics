@@ -1,0 +1,7 @@
+Overall, 70.9% of tickets got a first response within target.
+High-priority tickets do worst: only 34.4% meet their 4-hour target, compared with 72.8% of Medium (12h target) and 92.8% of Low (24h target).
+Priority isn't changing how fast tickets are answered. The median first response is 6.5h for High and 6.0h for Low, so urgent tickets wait in the same queue as everything else.
+401 tickets (11.5%) were still open at the snapshot, and 151 of them were more than 3 days old.
+Customer satisfaction is middling, at 2.98 out of 5, and only 56% of closed tickets got a survey response. CSAT was about the same whether or not the SLA was met, so response speed alone doesn't explain it.
+
+Recommendation: Fix triage first: route High-priority tickets to a separate, faster queue (or a dedicated agent per shift) so they are answered within 4 hours. Then work through the backlog oldest first, and add a short follow-up question to the CSAT survey to find out what is driving low scores.

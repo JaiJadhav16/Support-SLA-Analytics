@@ -1,0 +1,4 @@
+priority,tickets,eligible,met,open_tickets,sla_pct
+High,703,700,241,87,34.43
+Medium,1773,1755,1278,190,72.82
+Low,1024,1008,935,124,92.76
